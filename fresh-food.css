@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap');
+:root{--paper:#F8F5F2;--brown:#2D1B15;--orange:#FF7A00;--green:#8BC34A;--muted:#66544E;--shadow:0 8px 24px rgba(45,27,21,.05)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--brown);font-family:Montserrat,sans-serif}
+.container{max-width:1200px;margin:auto;padding:24px;display:grid;gap:24px}
+header,footer{background:var(--brown);color:white;padding:24px;border-radius:16px;text-align:center}
+h1,h2,h3,p{margin:0}
+h1{font-size:32px;font-weight:800}
+h2{font-size:26px;margin-bottom:16px}
+h3{font-size:20px;margin-bottom:8px}
+nav{display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap;background:var(--orange);padding:12px;border-radius:16px}
+nav:empty{display:none}
+.nav-link,.nav-button{background:transparent;color:var(--brown);border:0;border-radius:8px;font:inherit;font-weight:700;padding:8px 12px;cursor:pointer;text-decoration:none;transition:background-color 150ms}
+.nav-link:hover,.nav-button:hover,.nav-current{background:#ffffff50}
+main{display:grid;gap:24px;min-width:0}
+.surface,.filters,.dish-card{padding:24px;background:white;border-radius:16px;box-shadow:var(--shadow)}
+.filters{display:grid;gap:12px}
+.filter-fields{display:flex;gap:12px;flex-wrap:wrap;align-items:end}
+.field{display:grid;gap:6px;font-weight:600;min-width:0}
+.check{display:flex;align-items:center;gap:8px;min-height:41px}
+.range{width:7rem}
+input,select{max-width:100%;font:inherit;color:inherit;background:white;padding:9px;border:1px solid #a99b93;border-radius:8px}
+input:focus-visible,select:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #2D1B15;outline-offset:2px}
+.menu-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.dish-card{display:flex;flex-direction:column;gap:12px;transition:transform 250ms}
+.dish-card:hover{transform:translateY(-5px)}
+.description,.muted{color:var(--muted);line-height:1.5}
+.description{font-size:14px}
+.price{color:#9D4700;font-size:22px;font-weight:800}
+.btn,.btn-add,.btn-repeat,.btn-save{display:inline-block;padding:12px 18px;background:var(--green);color:var(--brown);border:0;border-radius:8px;font:inherit;font-weight:700;text-align:center;text-decoration:none;cursor:pointer;transition:background-color 150ms;touch-action:manipulation}
+.btn:hover,.btn-add:hover,.btn-repeat:hover,.btn-save:hover{background:#7CB342}
+.secondary{background:var(--brown);color:white}
+.secondary:hover{background:#57372b}
+.btn-add{margin-top:auto}
+button:disabled{cursor:default;opacity:.55}
+.results-line{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;min-height:30px}
+.stack{display:grid;gap:16px}
+.row,.order-card,.tracker-box{background:var(--paper);padding:16px;border-radius:12px}
+.row,.order-card,.actions{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+.order-card{border-left:6px solid var(--green)}
+.order-card p,.tracker-box p,.surface p{line-height:1.5}
+.badge{display:inline-block;border-radius:20px;background:#ffe0b2;padding:6px 14px;font-weight:700}
+.confirmation{text-align:center;max-width:540px;width:100%;margin:0 auto}
+.total{font-size:20px;font-weight:800}
+.feedback{min-height:1.5em;color:#5c3122}
+.tabs{display:flex;gap:12px;flex-wrap:wrap}
+.steps{display:flex;flex-wrap:wrap;gap:12px;padding:12px 20px;margin:0}
+.done{font-weight:800}
+.quantity{width:5.5rem}
+[hidden]{display:none!important}
+@media(max-width:768px){.container{padding:14px;gap:16px}.menu-grid{grid-template-columns:1fr}.surface,.filters,.dish-card{padding:16px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
+#dish-details{max-width:min(500px,calc(100vw - 32px));padding:24px;border:0;border-radius:16px;color:var(--brown);background:white;box-shadow:var(--shadow)}
+#dish-details::backdrop{background:#2D1B1599}
+#repeat-details{margin-bottom:14px}
+body:has(#ux-log-panel){padding-bottom:58px}
+#ux-log-panel{position:fixed;left:12px;bottom:12px;display:flex;flex-wrap:wrap;gap:6px;z-index:1000}
+#ux-log-panel button{border:0;border-radius:8px;padding:9px 11px;background:#2D1B15;color:#fff;font:600 13px Montserrat,Arial,sans-serif;cursor:pointer}
+#ux-log-panel button+button{background:#FF7A00;color:#2D1B15}

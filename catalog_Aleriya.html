@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fresh Food — Каталог меню</title>
+<link rel="stylesheet" href="fresh-food.css">
+<script src="fresh-food.js" defer></script>
+</head>
+<body data-page="catalog">
+<div class="container">
+<header><h1>FRESH FOOD</h1></header>
+<nav id="navigation" aria-label="Основная навигация"></nav>
+<main id="main"><form class="filters" id="filters">
+<h2>Каталог меню</h2>
+<div class="filter-fields">
+<label class="field">Название<input id="dish-search" name="q" type="search" placeholder="Например, боул"></label>
+<label class="field">Категория<select name="category"><option value="">Все категории</option><option>Горячее</option><option>Супы</option><option>Десерты</option></select></label>
+<label class="field">Ккал от<input class="range" id="cal-min" name="min" type="number" min="0"></label>
+<label class="field">Ккал до<input class="range" id="cal-max" name="max" type="number" min="0"></label>
+<label class="field">Цена до, ₽<input class="range" name="price" type="number" min="0"></label>
+<label class="field">Сортировка<select name="sort"><option value="">По меню</option><option value="price">Сначала дешевле</option><option value="calories">Сначала меньше ккал</option></select></label>
+<label class="field check"><input id="filter-lactose" name="lactose" type="checkbox">Без лактозы</label>
+<button class="btn secondary" type="reset">Сбросить</button>
+</div>
+</form>
+<div class="results-line"><p id="category-result" role="status"></p><p id="catalog-feedback" role="status"></p></div>
+<div class="menu-grid" id="menu-grid"></div><dialog id="dish-details" aria-labelledby="dish-title">
+<div class="stack">
+<h2 id="dish-title"></h2><p id="dish-content"></p><p class="price" id="dish-price"></p>
+<div class="actions">
+<form method="dialog"><button class="btn secondary">Закрыть</button></form>
+<button class="btn" id="details-add" type="button">Добавить в корзину</button>
+</div></div></dialog>
+</main>
+<footer>© 2026 Fresh Food. Все права защищены.</footer>
+</div>
+<script src="logger_Aleriya.js"></script>
+</body>
+</html>

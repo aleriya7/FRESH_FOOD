@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fresh Food — Личный кабинет</title>
+<link rel="stylesheet" href="fresh-food.css">
+<style>
+.steps{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;padding:16px 0 0;counter-reset:step}
+.steps li{counter-increment:step;text-align:center;position:relative;font-size:14px}
+.steps li::before{content:counter(step);display:grid;place-items:center;margin:0 auto 8px;border-radius:50%;width:32px;height:32px;background:#ded8d3;color:#2D1B15;font-weight:800;position:relative;z-index:1}
+.steps li + li::after{content:"";height:4px;width:100%;background:#ded8d3;position:absolute;top:14px;right:50%}
+.steps li:has(~ .done)::before,.steps li:has(~ .done)::after,.steps .done::after{background:#8BC34A}
+.steps .done::before{background:#FF7A00;box-shadow:0 0 0 4px #ff7a0033}
+</style>
+<script src="fresh-food.js" defer></script>
+</head>
+<body data-page="profile">
+<div class="container">
+<header><h1>FRESH FOOD</h1></header>
+<nav id="navigation" aria-label="Основная навигация"></nav>
+<main id="main"><div class="tabs"><button class="btn" data-tab="history" aria-pressed="true">История заказов</button><button class="btn secondary" data-tab="active" aria-pressed="false">Текущий заказ</button></div>
+<section class="surface"><h2 id="profile-title">История заказов</h2><div class="stack" id="profile-orders"></div></section></main>
+<footer>© 2026 Fresh Food. Все права защищены.</footer>
+</div>
+<script src="logger_Aleriya.js"></script>
+</body>
+</html>

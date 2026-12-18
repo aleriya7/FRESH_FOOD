@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fresh Food — Корзина</title>
+<link rel="stylesheet" href="fresh-food.css">
+<script src="fresh-food.js" defer></script>
+</head>
+<body data-page="cart">
+<div class="container">
+<header><h1>FRESH FOOD</h1></header>
+<nav id="navigation" aria-label="Основная навигация"></nav>
+<main id="main"><section class="surface"><h2>Корзина</h2><div id="cart-lines" class="stack"></div><p id="cart-feedback" class="feedback" role="status"></p></section>
+<section class="surface" id="checkout" hidden><h2>Оформление заказа</h2>
+<p class="muted" id="repeat-details" hidden>Данные доставки из прошлого заказа. Проверьте их перед подтверждением.</p>
+<form id="order-form" class="stack">
+<label class="field">Имя<input name="customer" autocomplete="name" required maxlength="80"></label>
+<label class="field">Телефон<input name="phone" autocomplete="tel" type="tel" maxlength="22" required></label>
+<label class="field">Адрес доставки<input name="address" autocomplete="street-address" required maxlength="220" placeholder="Город, улица, дом"></label>
+<label class="field">Время доставки<select name="slot" required><option value="">Выберите интервал</option><option>12:00–14:00</option><option>14:00–16:00</option><option>18:00–20:00</option></select></label>
+<label class="field">Оплата<select name="payment" required><option value="">Выберите способ оплаты</option><option selected>При получении</option><option>Демонстрационная онлайн-оплата</option></select></label>
+<button class="btn" type="submit">Подтвердить заказ</button>
+</form></section></main>
+<footer>© 2026 Fresh Food. Все права защищены.</footer>
+</div>
+<script src="logger_Aleriya.js"></script>
+</body>
+</html>
